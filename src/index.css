@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  [data-theme="dark"] {
+    --color-white: #18181b;
+    --color-gray-50: #09090b;
+    --color-gray-100: #27272a;
+    --color-gray-200: #3f3f46;
+    --color-gray-300: #52525b;
+    --color-gray-400: #a1a1aa;
+    --color-gray-500: #a1a1aa;
+    --color-gray-600: #d4d4d8;
+    --color-gray-700: #e4e4e7;
+    --color-gray-900: #ffffff;
+    
+    --color-indigo-50: #1e1b4b;
+    --color-indigo-100: #312e81;
+    --color-indigo-200: #3730a3;
+    --color-indigo-300: #4338ca;
+    --color-indigo-500: #6366f1;
+    --color-indigo-600: #818cf8;
+    --color-indigo-700: #a5b4fc;
+
+    --color-red-50: #450a0a;
+    --color-red-500: #ef4444;
+    
+    --color-green-50: #052e16;
+    --color-green-600: #4ade80;
+
+    --color-blue-50: #172554;
+    --color-blue-500: #3b82f6;
+  }
+
+  [data-theme="modern"] {
+    --color-white: #050505;
+    --color-gray-50: #000000;
+    --color-gray-100: #111111;
+    --color-gray-200: #222222;
+    --color-gray-300: #333333;
+    --color-gray-400: #666666;
+    --color-gray-500: #888888;
+    --color-gray-600: #aaaaaa;
+    --color-gray-700: #cccccc;
+    --color-gray-900: #ffffff;
+    
+    --color-indigo-50: #022c22;
+    --color-indigo-100: #064e3b;
+    --color-indigo-200: #065f46;
+    --color-indigo-300: #047857;
+    --color-indigo-500: #10b981;
+    --color-indigo-600: #00ff9d; 
+    --color-indigo-700: #34d399;
+
+    --color-red-50: #450a0a;
+    --color-red-500: #ff003c;
+    
+    --color-green-50: #022c22;
+    --color-green-600: #00ff9d;
+
+    --color-blue-50: #082f49;
+    --color-blue-500: #0ea5e9;
+  }
+}
+
+[data-theme="modern"] {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+[data-theme="modern"] .rounded-2xl,
+[data-theme="modern"] .rounded-3xl,
+[data-theme="modern"] .rounded-xl,
+[data-theme="modern"] .rounded-lg {
+  border-radius: 0px !important;
+}
+
+[data-theme="modern"] button {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+[data-theme="modern"] .shadow-2xl, 
+[data-theme="modern"] .shadow-lg, 
+[data-theme="modern"] .shadow-sm,
+[data-theme="modern"] .shadow-md {
+  box-shadow: none !important;
+}
+
+[data-theme="modern"] .bg-white {
+  border: 1px solid #333;
+}
+
+[data-theme="modern"] .border-gray-100,
+[data-theme="modern"] .border-gray-200 {
+  border-color: #333 !important;
+}
+
+[data-theme="modern"] .bg-indigo-600 {
+  color: #000 !important;
+  box-shadow: 0 0 20px rgba(0, 255, 157, 0.4) !important;
+}
+
+[data-theme="modern"] .text-white {
+  color: #fff;
+}
+
+[data-theme="modern"] .bg-indigo-600.text-white,
+[data-theme="modern"] .bg-indigo-600 .text-white {
+  color: #000 !important;
+}
+
